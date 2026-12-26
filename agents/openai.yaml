@@ -1,0 +1,4 @@
+interface:
+  display_name: "期末复习助手"
+  short_description: "协作核对考试信息，按题型整理讲义与带练，开卷另做考场速查资料"
+  default_prompt: "用 $final-exam-review 核对这门课的考试信息和现有资料，按我的时间和开闭卷要求安排复习。"
